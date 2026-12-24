@@ -36,7 +36,7 @@ We build a lot in the open. A few highlights:
 - **[ossrules.md](https://github.com/modem-dev/ossrules)** - Real `AGENTS.md` and `CLAUDE.md` files from open source projects, explained ([website](https://ossrules.md))
 - **[Boxery](https://github.com/modem-dev/boxery)** - Give your coding agents their own VMs
 - **[slop-scan](https://github.com/modem-dev/slop-scan)** - Find AI-associated slop patterns in JavaScript and TypeScript repos
-- **[skills](https://github.com/modem-dev/skills)** - Agent skills we use and share
+- **[skills](https://github.com/modem-dev/skills)** - Agent skills from the Modem team
 - **[drizzle-scoped-db](https://github.com/modem-dev/drizzle-scoped-db)** - Scope-enforced DB queries for Drizzle ORM
 - **[glance-agent-plugins](https://github.com/modem-dev/glance-agent-plugins)** - Plugins for [glance.sh](https://glance.sh), temporary image sharing for coding agents
 - **[podguy](https://github.com/modem-dev/podguy)** - Agent-driven post-production workflow for video podcasts
