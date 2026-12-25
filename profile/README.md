@@ -11,7 +11,7 @@
 <h3 align="center">Find, fix, and follow up on every customer concern.</h3>
 
 <p align="center">
-  Modem collects what customers tell your team in group chat, support tickets, GitHub issues, and more. It groups related reports, links them to the work that resolves them, and keeps track of who to follow up with.
+  Modem collects what customers tell your team in support, chat, calls, and issue trackers. It groups related reports, links them to the work that resolves them, and keeps track of who to follow up with.
 </p>
 
 <p align="center">
